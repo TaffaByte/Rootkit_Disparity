@@ -279,6 +279,7 @@ int BPF_PROG(handle_sched_switch, bool preempt, struct task_struct *prev,
 	record_sched(pid, tgid, comm);
 	return 0;
 }
+```
 
 ## Final Verification Status (Resolved)
 
